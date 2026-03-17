@@ -1,0 +1,7 @@
+[project]
+name = "ubuntu-ai"
+version = "0.1.0"
+description = "Simple Ubuntu autoinstall file server"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []

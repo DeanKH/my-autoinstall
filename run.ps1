@@ -1,0 +1,1 @@
+$p = Read-Host "Password" -AsSecureString; $b = [Runtime.InteropServices.Marshal]::SecureStringToBSTR($p); try { [Runtime.InteropServices.Marshal]::PtrToStringBSTR($b) | openssl passwd -6 -stdin } finally { [Runtime.InteropServices.Marshal]::ZeroFreeBSTR($b) }

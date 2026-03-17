@@ -1,0 +1,31 @@
+autoinstall:
+  version: 1
+  locale: en_US.UTF-8
+  keyboard:
+    layout: jp
+  timezone: Asia/Tokyo
+  ssh:
+    install-server: true
+    allow-pw: true
+  identity:
+    hostname: {MACHINE_NAME}
+    realname: {REAL_NAME}
+    username: {USERNAME}
+    password: "{PASSWORD_HASH}"
+  storage:
+    layout:
+      name: lvm
+      sizing-policy: all
+  packages:
+    - vim
+    - neovim
+    - tmux
+    - git
+    - zsh
+    - htop
+    - curl
+    - ca-certificates
+    - fcitx5-mozc
+    - mozc-utils-gui
+    - dkms
+    - libfuse2
